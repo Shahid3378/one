@@ -1,1 +1,2 @@
     this is my file 2 from one folder
+    adding more line in the file
