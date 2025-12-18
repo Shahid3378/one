@@ -1,2 +1,4 @@
 I am a fix file in one folder
 used to fix the bug
+
+fix another bug
